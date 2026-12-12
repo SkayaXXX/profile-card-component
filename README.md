@@ -20,8 +20,8 @@ This is a solution to the [Profile card component challenge on Frontend Mentor](
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/SkayaXXX/profile-card-component)
-- Live Site URL: [Add live site URL here](https://skayaxxx.github.io/profile-card-component/)
+- Solution URL: [GitHub Repository](https://github.com/SkayaXXX/profile-card-component)
+- Live Site URL: [Live Demo](https://skayaxxx.github.io/profile-card-component/)
 
 ## My process
 
