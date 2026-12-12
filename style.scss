@@ -1,0 +1,132 @@
+$color-bg-main: hsl(185, 75%, 39%);
+$color-text-primary: hsl(229, 23%, 23%);
+$color-text-secondary: hsl(227, 10%, 46%);
+$color-border: hsl(225, 10%, 92%);
+$color-bg-card: hsl(0, 0%, 100%); 
+$font-main: 'Kumbh Sans', sans-serif;
+$color-link: hsl(335, 100%, 59%); 
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+list-style: none;
+}
+
+img {
+    display: block;
+    max-inline-size: 100%;
+}
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    @include flex-center;
+    min-block-size: 100vh;
+    flex-direction: column;
+    background-color: $color-bg-main;
+    font-family: $font-main;
+    background-image: url(./images/bg-pattern-top.svg), url(./images/bg-pattern-bottom.svg);
+    background-repeat: no-repeat;
+    background-position: right 50vw bottom 35vh, left 48vw top 52vh;
+    overflow: hidden;
+}
+
+main {
+    inline-size: 100%;
+    @include flex-center;
+}
+
+.profile-card {
+    max-inline-size: clamp(20.375rem, calc(90vw - 3rem), 21.875rem);
+    inline-size: 100%;
+    background-color: $color-bg-card;
+    border-radius: 0.9375rem;
+    box-shadow: 0 3.125rem 6.25rem -1.25rem rgba($color-text-primary, 0.25);
+    overflow: hidden;
+    text-align: center;
+
+    &__banner {
+        inline-size: 100%;
+        block-size: 8.75rem;
+        object-fit: cover;
+    }
+
+    &__avatar {
+        border: 0.3125rem solid $color-bg-card;
+        border-radius: 50%;
+        margin-inline: auto;
+        margin-block-start: -3.3125rem;
+        inline-size: 6.625rem;
+        block-size: 6.625rem;
+        position: relative;
+    }
+
+    &__name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.375rem;
+    color: $color-text-primary;
+    margin-block-start: 1.5rem;
+    }
+
+    &__age {
+        font-weight: 400;
+        color: $color-text-secondary;
+        margin-inline-start: 0.5rem;
+    }
+
+    &__location {
+        color: $color-text-secondary;
+        font-size: 0.875rem;
+        font-weight: 400;
+        margin-block-start: 0.5rem;
+        margin-block-end: 1.75rem;
+    }
+
+    &__stats {
+        @include flex-center;
+        justify-content: space-around;
+        border-block-start: 0.0625rem solid $color-border;
+        padding-block: 1.5rem;
+        padding-inline: 1.5rem;
+    }
+
+    &__stat-value {
+        color: $color-text-primary;
+        font-size: 1.125rem;
+        font-weight: 700;
+        line-height: 1.375rem;
+    }
+
+    &__stat-label {
+        color: $color-text-secondary;
+        font-size: 0.625rem;
+        font-weight: 400;
+        line-height: 0.75rem;
+        margin-block-start: 0.375rem;
+        letter-spacing: 0.09375rem;
+    }
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    color: $color-text-primary;
+    line-height: 1.4;
+    position: absolute;
+    inset-block-end: 1rem;
+    text-align: center;
+    padding-inline: 1rem;
+
+    a {
+        color: $color-link;
+        text-decoration: none;
+    }
+}
